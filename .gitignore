@@ -1,0 +1,25 @@
+# Ignore build and IDE files
+.gradle/
+build/
+out/
+*.class
+*.jar
+*.war
+
+# IDE specific
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignore generated test/output files
+encrypted.enc
+decrypted.txt
+output.txt
+sample.txt
